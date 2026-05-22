@@ -1,0 +1,36 @@
+
+body{
+    overflow: hidden;
+    margin: 0px;
+}
+
+#div1{
+    width: 200px;
+    height: 200px;
+    background-image: linear-gradient(to right, darkblue, blue, white);
+    background-size: 200px 20px;
+    position: absolute;
+    inset: 0px;
+    top: 50%;
+    left: 50%;
+    animation: rotate1 1s linear infinite;
+}
+
+.grab1{
+    cursor: grabbing;
+}
+
+@keyframes rotate1{
+    0%{background-position: 0 0;}
+    100%{background-position: 200px 0;}
+}
+
+#div2{
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    border-radius: 30px;
+    box-shadow: 5px 5px 30px gray, -5px -5px 30px gray;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+}
